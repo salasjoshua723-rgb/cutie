@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wimpy Diary ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+      color: white;
+      text-align: center;
+    }h1 {
+  margin-top: 30px;
+  font-size: 2.5em;
+}
+
+.timeline {
+  position: relative;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  background: white;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -2px;
+}
+
+.memory {
+  padding: 20px;
+  position: relative;
+  width: 50%;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  left: 50%;
+}
+
+.memory img {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 10px;
+  display: none;
+}
+
+.content {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.heart {
+  font-size: 3em;
+  margin-top: 20px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+  </style>
+</head>
+<body>  <h1>Another Year of Hate and Love 💕</h1>
+  <p>You know where to tap:)</p>  <div class="timeline"><div class="memory left">
+  <div class="content" onclick="showImage('img1')">
+    <h3>Concert?</h3>
+    <p>I know this pic is a year ago, not planning to include other pictures to save space ofc. This moment is still the best for me as it's our first time watching a close-to-concert band, but I kind of realize that it was pointless as I'm just looking at you the whole time :p</p>
+    <img id="img1" src="photo1.jpg">
+  </div>
+</div>
+
+<div class="memory right">
+  <div class="content" onclick="showImage('img2')">
+    <h3>No More</h3>
+    <p>Finally, the moment school ended and we got lots of award, probably the happiest moment of my life during that time as I was thinking that finally no more LAS. But also the saddest ever happened as it marks a new chapter in our life and it is where our path split. I'm still getting sad just thinking about it. I wish we could continue being a classmates in college, but oh well, no money tsk!</p>
+    <img id="img2" src="photo2.jpg">
+  </div>
+</div>
+
+<div class="memory left">
+  <div class="content" onclick="showImage('img3')">
+    <h3>Stomach Ache</h3>
+    <p>Nothing's special, just you being pretty as always and also hot. And me looking ass. Nothing else to say and remember, except the stomach ache</p>
+    <img id="img3" src="photo3.jpg">
+  </div>
+</div>
+
+<div class="memory right">
+  <div class="content" onclick="showImage('img4')">
+    <h3>Out of Town</h3>
+    <p>Awkward photo ever, but at least we took in the city. Marks my era of poverty</p>
+    <img id="img4" src="photo4.jpg">
+  </div>
+</div>
+
+<div class="memory left">
+  <div class="content" onclick="showImage('img5')">
+    <h3>Relapse or Refresh?</h3>
+    <p>A quick refresh and recharge after a few months of fighting in college, I probably need this kind of moment in the future. Blooming and prettier than ever before, I think your face is evolving daily?</p>
+    <img id="img5" src="photo5.jpg">
+  </div>
+</div>
+
+<div class="memory right">
+  <div class="content" onclick="showImage('img6')">
+    <h3>Band Part 2</h3>
+    <p>I was laughing in silent here because I brought my friend and the three of us were kind a bit awkward. Well in the end, it turned pretty fine. I'm so handsome</p>
+    <img id="img6" src="photo6.jpg">
+  </div>
+</div>
+
+<div class="memory left">
+  <div class="content" onclick="showImage('img7')">
+    <h3>Monday</h3>
+    <p>A sweet reunion after a month? The time I gave you my anniversary gift. I hope you liked it. I was kind of expecting something tho:((. Yay, latest photo!</p>
+    <img id="img7" src="photo7.jpg">
+  </div>
+</div>
+
+
+  </div>  <div class="heart">❤️</div>
+  <p>Happy 3rd Anniversary Baby, may you find this letter annoying and sweet hehe, I love you. Mwaaaaa!!💖</p>  <script>
+    function showImage(id) {
+      var img = document.getElementById(id);
+      if (img.style.display === "block") {
+        img.style.display = "none";
+      } else {
+        img.style.display = "block";
+      }
+    }
+  </script></body>
+</html>
